@@ -6,6 +6,7 @@ from scipy.integrate import odeint
 from sklearn.metrics import mean_squared_error, mean_absolute_error
 from pmdarima import auto_arima
 import warnings
+import streamlit as st
 
 # Suppress warnings for cleaner output
 warnings.filterwarnings("ignore")
@@ -218,4 +219,4 @@ plt.gcf().text(0.92, 0.5, metrics_text, fontsize=12, bbox=dict(facecolor='white'
 plt.tight_layout()
 plt.show()
 
-
+st.pyplot(plt)
